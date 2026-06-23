@@ -1,0 +1,470 @@
+[
+  {
+    "date": "2026-06-23",
+    "group": "K",
+    "team_a": "Colombia",
+    "team_b": "DR Congo",
+    "predicted_score_a": 2,
+    "predicted_score_b": 0,
+    "ensemble_ev": 0.6107,
+    "p_exact": 0.0899,
+    "consensus": "MAJORITY",
+    "xg_a": 1.96,
+    "xg_b": 0.68,
+    "outcome_probs": {
+      "team_a_win": 0.679,
+      "draw": 0.203,
+      "team_b_win": 0.118
+    }
+  },
+  {
+    "date": "2026-06-23",
+    "group": "L",
+    "team_a": "Croatia",
+    "team_b": "Panama",
+    "predicted_score_a": 1,
+    "predicted_score_b": 0,
+    "ensemble_ev": 0.8754,
+    "p_exact": 0.1811,
+    "consensus": "STRONG",
+    "xg_a": 1.29,
+    "xg_b": 0.62,
+    "outcome_probs": {
+      "team_a_win": 0.526,
+      "draw": 0.295,
+      "team_b_win": 0.179
+    }
+  },
+  {
+    "date": "2026-06-24",
+    "group": "A",
+    "team_a": "Czechia",
+    "team_b": "Mexico",
+    "predicted_score_a": 0,
+    "predicted_score_b": 1,
+    "ensemble_ev": 1.1723,
+    "p_exact": 0.2308,
+    "consensus": "STRONG",
+    "xg_a": 0.3,
+    "xg_b": 1.66,
+    "outcome_probs": {
+      "team_a_win": 0.062,
+      "draw": 0.221,
+      "team_b_win": 0.717
+    }
+  },
+  {
+    "date": "2026-06-24",
+    "group": "A",
+    "team_a": "South Africa",
+    "team_b": "South Korea",
+    "predicted_score_a": 0,
+    "predicted_score_b": 1,
+    "ensemble_ev": 1.0738,
+    "p_exact": 0.2489,
+    "consensus": "STRONG",
+    "xg_a": 0.35,
+    "xg_b": 1.23,
+    "outcome_probs": {
+      "team_a_win": 0.105,
+      "draw": 0.307,
+      "team_b_win": 0.588
+    }
+  },
+  {
+    "date": "2026-06-24",
+    "group": "B",
+    "team_a": "Switzerland",
+    "team_b": "Canada",
+    "predicted_score_a": 1,
+    "predicted_score_b": 1,
+    "ensemble_ev": 0.3818,
+    "p_exact": 0.0933,
+    "consensus": "MAJORITY",
+    "xg_a": 1.32,
+    "xg_b": 1.25,
+    "outcome_probs": {
+      "team_a_win": 0.385,
+      "draw": 0.267,
+      "team_b_win": 0.348
+    }
+  },
+  {
+    "date": "2026-06-24",
+    "group": "B",
+    "team_a": "Bosnia and Herzegovina",
+    "team_b": "Qatar",
+    "predicted_score_a": 0,
+    "predicted_score_b": 0,
+    "ensemble_ev": 1.5692,
+    "p_exact": 0.5009,
+    "consensus": "STRONG",
+    "xg_a": 0.41,
+    "xg_b": 0.3,
+    "outcome_probs": {
+      "team_a_win": 0.263,
+      "draw": 0.555,
+      "team_b_win": 0.183
+    }
+  },
+  {
+    "date": "2026-06-24",
+    "group": "C",
+    "team_a": "Scotland",
+    "team_b": "Brazil",
+    "predicted_score_a": 0,
+    "predicted_score_b": 1,
+    "ensemble_ev": 0.8792,
+    "p_exact": 0.1601,
+    "consensus": "STRONG",
+    "xg_a": 0.69,
+    "xg_b": 1.51,
+    "outcome_probs": {
+      "team_a_win": 0.17,
+      "draw": 0.259,
+      "team_b_win": 0.571
+    }
+  },
+  {
+    "date": "2026-06-24",
+    "group": "C",
+    "team_a": "Morocco",
+    "team_b": "Haiti",
+    "predicted_score_a": 1,
+    "predicted_score_b": 0,
+    "ensemble_ev": 1.1653,
+    "p_exact": 0.2353,
+    "consensus": "STRONG",
+    "xg_a": 1.6,
+    "xg_b": 0.3,
+    "outcome_probs": {
+      "team_a_win": 0.704,
+      "draw": 0.231,
+      "team_b_win": 0.065
+    }
+  },
+  {
+    "date": "2026-06-25",
+    "group": "D",
+    "team_a": "T\u00fcrkiye",
+    "team_b": "United States",
+    "predicted_score_a": 0,
+    "predicted_score_b": 1,
+    "ensemble_ev": 0.8954,
+    "p_exact": 0.1533,
+    "consensus": "STRONG",
+    "xg_a": 0.69,
+    "xg_b": 1.63,
+    "outcome_probs": {
+      "team_a_win": 0.155,
+      "draw": 0.246,
+      "team_b_win": 0.599
+    }
+  },
+  {
+    "date": "2026-06-25",
+    "group": "D",
+    "team_a": "Paraguay",
+    "team_b": "Australia",
+    "predicted_score_a": 0,
+    "predicted_score_b": 1,
+    "ensemble_ev": 0.8922,
+    "p_exact": 0.1944,
+    "consensus": "STRONG",
+    "xg_a": 0.58,
+    "xg_b": 1.21,
+    "outcome_probs": {
+      "team_a_win": 0.176,
+      "draw": 0.309,
+      "team_b_win": 0.515
+    }
+  },
+  {
+    "date": "2026-06-25",
+    "group": "E",
+    "team_a": "Ecuador",
+    "team_b": "Germany",
+    "predicted_score_a": 0,
+    "predicted_score_b": 1,
+    "ensemble_ev": 0.9351,
+    "p_exact": 0.1581,
+    "consensus": "STRONG",
+    "xg_a": 0.64,
+    "xg_b": 1.7,
+    "outcome_probs": {
+      "team_a_win": 0.137,
+      "draw": 0.233,
+      "team_b_win": 0.631
+    }
+  },
+  {
+    "date": "2026-06-25",
+    "group": "E",
+    "team_a": "Cura\u00e7ao",
+    "team_b": "Ivory Coast",
+    "predicted_score_a": 0,
+    "predicted_score_b": 1,
+    "ensemble_ev": 1.084,
+    "p_exact": 0.2656,
+    "consensus": "STRONG",
+    "xg_a": 0.3,
+    "xg_b": 1.09,
+    "outcome_probs": {
+      "team_a_win": 0.101,
+      "draw": 0.336,
+      "team_b_win": 0.563
+    }
+  },
+  {
+    "date": "2026-06-25",
+    "group": "F",
+    "team_a": "Japan",
+    "team_b": "Sweden",
+    "predicted_score_a": 2,
+    "predicted_score_b": 1,
+    "ensemble_ev": 0.8299,
+    "p_exact": 0.0979,
+    "consensus": "STRONG",
+    "xg_a": 2.28,
+    "xg_b": 1.08,
+    "outcome_probs": {
+      "team_a_win": 0.646,
+      "draw": 0.188,
+      "team_b_win": 0.166
+    }
+  },
+  {
+    "date": "2026-06-25",
+    "group": "F",
+    "team_a": "Tunisia",
+    "team_b": "Netherlands",
+    "predicted_score_a": 0,
+    "predicted_score_b": 3,
+    "ensemble_ev": 1.2346,
+    "p_exact": 0.1614,
+    "consensus": "STRONG",
+    "xg_a": 0.33,
+    "xg_b": 3.25,
+    "outcome_probs": {
+      "team_a_win": 0.017,
+      "draw": 0.066,
+      "team_b_win": 0.916
+    }
+  },
+  {
+    "date": "2026-06-26",
+    "group": "G",
+    "team_a": "Egypt",
+    "team_b": "Iran",
+    "predicted_score_a": 1,
+    "predicted_score_b": 1,
+    "ensemble_ev": 0.4185,
+    "p_exact": 0.0993,
+    "consensus": "MAJORITY",
+    "xg_a": 1.03,
+    "xg_b": 1.06,
+    "outcome_probs": {
+      "team_a_win": 0.345,
+      "draw": 0.301,
+      "team_b_win": 0.354
+    }
+  },
+  {
+    "date": "2026-06-26",
+    "group": "G",
+    "team_a": "New Zealand",
+    "team_b": "Belgium",
+    "predicted_score_a": 0,
+    "predicted_score_b": 1,
+    "ensemble_ev": 1.1206,
+    "p_exact": 0.2064,
+    "consensus": "STRONG",
+    "xg_a": 0.37,
+    "xg_b": 1.74,
+    "outcome_probs": {
+      "team_a_win": 0.072,
+      "draw": 0.214,
+      "team_b_win": 0.714
+    }
+  },
+  {
+    "date": "2026-06-26",
+    "group": "H",
+    "team_a": "Cape Verde",
+    "team_b": "Saudi Arabia",
+    "predicted_score_a": 0,
+    "predicted_score_b": 0,
+    "ensemble_ev": 0.9779,
+    "p_exact": 0.2804,
+    "consensus": "STRONG",
+    "xg_a": 0.74,
+    "xg_b": 0.58,
+    "outcome_probs": {
+      "team_a_win": 0.351,
+      "draw": 0.396,
+      "team_b_win": 0.252
+    }
+  },
+  {
+    "date": "2026-06-26",
+    "group": "H",
+    "team_a": "Uruguay",
+    "team_b": "Spain",
+    "predicted_score_a": 0,
+    "predicted_score_b": 2,
+    "ensemble_ev": 0.5175,
+    "p_exact": 0.0715,
+    "consensus": "MAJORITY",
+    "xg_a": 0.91,
+    "xg_b": 1.82,
+    "outcome_probs": {
+      "team_a_win": 0.184,
+      "draw": 0.228,
+      "team_b_win": 0.588
+    }
+  },
+  {
+    "date": "2026-06-26",
+    "group": "I",
+    "team_a": "Norway",
+    "team_b": "France",
+    "predicted_score_a": 1,
+    "predicted_score_b": 2,
+    "ensemble_ev": 0.5545,
+    "p_exact": 0.0697,
+    "consensus": "MAJORITY",
+    "xg_a": 1.03,
+    "xg_b": 2.01,
+    "outcome_probs": {
+      "team_a_win": 0.188,
+      "draw": 0.213,
+      "team_b_win": 0.598
+    }
+  },
+  {
+    "date": "2026-06-26",
+    "group": "I",
+    "team_a": "Senegal",
+    "team_b": "Iraq",
+    "predicted_score_a": 1,
+    "predicted_score_b": 0,
+    "ensemble_ev": 0.9695,
+    "p_exact": 0.186,
+    "consensus": "STRONG",
+    "xg_a": 1.51,
+    "xg_b": 0.55,
+    "outcome_probs": {
+      "team_a_win": 0.609,
+      "draw": 0.257,
+      "team_b_win": 0.134
+    }
+  },
+  {
+    "date": "2026-06-27",
+    "group": "J",
+    "team_a": "Algeria",
+    "team_b": "Austria",
+    "predicted_score_a": 0,
+    "predicted_score_b": 1,
+    "ensemble_ev": 0.7588,
+    "p_exact": 0.1439,
+    "consensus": "STRONG",
+    "xg_a": 0.83,
+    "xg_b": 1.33,
+    "outcome_probs": {
+      "team_a_win": 0.235,
+      "draw": 0.284,
+      "team_b_win": 0.481
+    }
+  },
+  {
+    "date": "2026-06-27",
+    "group": "J",
+    "team_a": "Jordan",
+    "team_b": "Argentina",
+    "predicted_score_a": 0,
+    "predicted_score_b": 2,
+    "ensemble_ev": 1.2275,
+    "p_exact": 0.1942,
+    "consensus": "STRONG",
+    "xg_a": 0.3,
+    "xg_b": 2.42,
+    "outcome_probs": {
+      "team_a_win": 0.032,
+      "draw": 0.122,
+      "team_b_win": 0.845
+    }
+  },
+  {
+    "date": "2026-06-27",
+    "group": "K",
+    "team_a": "Colombia",
+    "team_b": "Portugal",
+    "predicted_score_a": 1,
+    "predicted_score_b": 2,
+    "ensemble_ev": 0.5964,
+    "p_exact": 0.0888,
+    "consensus": "STRONG",
+    "xg_a": 1.49,
+    "xg_b": 1.7,
+    "outcome_probs": {
+      "team_a_win": 0.336,
+      "draw": 0.235,
+      "team_b_win": 0.429
+    }
+  },
+  {
+    "date": "2026-06-27",
+    "group": "K",
+    "team_a": "DR Congo",
+    "team_b": "Uzbekistan",
+    "predicted_score_a": 1,
+    "predicted_score_b": 0,
+    "ensemble_ev": 1.1171,
+    "p_exact": 0.2621,
+    "consensus": "STRONG",
+    "xg_a": 1.21,
+    "xg_b": 0.3,
+    "outcome_probs": {
+      "team_a_win": 0.601,
+      "draw": 0.308,
+      "team_b_win": 0.09
+    }
+  },
+  {
+    "date": "2026-06-27",
+    "group": "L",
+    "team_a": "Panama",
+    "team_b": "England",
+    "predicted_score_a": 0,
+    "predicted_score_b": 1,
+    "ensemble_ev": 1.1274,
+    "p_exact": 0.2011,
+    "consensus": "STRONG",
+    "xg_a": 0.36,
+    "xg_b": 1.82,
+    "outcome_probs": {
+      "team_a_win": 0.066,
+      "draw": 0.2,
+      "team_b_win": 0.734
+    }
+  },
+  {
+    "date": "2026-06-27",
+    "group": "L",
+    "team_a": "Croatia",
+    "team_b": "Ghana",
+    "predicted_score_a": 1,
+    "predicted_score_b": 1,
+    "ensemble_ev": 0.2265,
+    "p_exact": 0.0534,
+    "consensus": "SPLIT",
+    "xg_a": 1.05,
+    "xg_b": 0.97,
+    "outcome_probs": {
+      "team_a_win": 0.368,
+      "draw": 0.305,
+      "team_b_win": 0.327
+    }
+  }
+]
