@@ -1,0 +1,386 @@
+[
+  {
+    "match_num": 73,
+    "date": "2026-06-28",
+    "venue": "Los Angeles",
+    "team_a": "South Korea",
+    "team_b": "Canada",
+    "slot1": "2A",
+    "slot2": "2B",
+    "score_a": 0,
+    "score_b": 1,
+    "ev": 0.7127810807577357,
+    "outcome_probs": {
+      "team_a_win": 0.239,
+      "draw_90min": 0.302,
+      "team_b_win": 0.459
+    },
+    "advance_probs": {
+      "team_a": 0.396,
+      "team_b": 0.604
+    },
+    "penalty_prob": 0.302,
+    "xg_a": 0.91,
+    "xg_b": 1.39
+  },
+  {
+    "match_num": 74,
+    "date": "2026-06-29",
+    "venue": "Foxborough",
+    "team_a": "Germany",
+    "team_b": "Scotland",
+    "slot1": "1E",
+    "slot2": "3ABCDF",
+    "score_a": 1,
+    "score_b": 0,
+    "ev": 0.9972460565767773,
+    "outcome_probs": {
+      "team_a_win": 0.713,
+      "draw_90min": 0.201,
+      "team_b_win": 0.086
+    },
+    "advance_probs": {
+      "team_a": 0.818,
+      "team_b": 0.182
+    },
+    "penalty_prob": 0.201,
+    "xg_a": 2.22,
+    "xg_b": 0.55
+  },
+  {
+    "match_num": 76,
+    "date": "2026-06-29",
+    "venue": "Houston",
+    "team_a": "Brazil",
+    "team_b": "Japan",
+    "slot1": "1C",
+    "slot2": "2F",
+    "score_a": 1,
+    "score_b": 2,
+    "ev": 0.5224266532097712,
+    "outcome_probs": {
+      "team_a_win": 0.362,
+      "draw_90min": 0.261,
+      "team_b_win": 0.377
+    },
+    "advance_probs": {
+      "team_a": 0.498,
+      "team_b": 0.502
+    },
+    "penalty_prob": 0.261,
+    "xg_a": 1.51,
+    "xg_b": 1.55
+  },
+  {
+    "match_num": 75,
+    "date": "2026-06-30",
+    "venue": "Guadalajara",
+    "team_a": "Netherlands",
+    "team_b": "Morocco",
+    "slot1": "1F",
+    "slot2": "2C",
+    "score_a": 1,
+    "score_b": 0,
+    "ev": 0.7431446410073446,
+    "outcome_probs": {
+      "team_a_win": 0.541,
+      "draw_90min": 0.254,
+      "team_b_win": 0.206
+    },
+    "advance_probs": {
+      "team_a": 0.672,
+      "team_b": 0.328
+    },
+    "penalty_prob": 0.254,
+    "xg_a": 1.83,
+    "xg_b": 1.01
+  },
+  {
+    "match_num": 77,
+    "date": "2026-06-30",
+    "venue": "New Jersey",
+    "team_a": "France",
+    "team_b": "Paraguay",
+    "slot1": "1I",
+    "slot2": "3CDFGH",
+    "score_a": 1,
+    "score_b": 0,
+    "ev": 1.0941673911336343,
+    "outcome_probs": {
+      "team_a_win": 0.799,
+      "draw_90min": 0.155,
+      "team_b_win": 0.046
+    },
+    "advance_probs": {
+      "team_a": 0.879,
+      "team_b": 0.121
+    },
+    "penalty_prob": 0.155,
+    "xg_a": 2.64,
+    "xg_b": 0.37
+  },
+  {
+    "match_num": 78,
+    "date": "2026-06-30",
+    "venue": "Arlington",
+    "team_a": "Ivory Coast",
+    "team_b": "Norway",
+    "slot1": "2E",
+    "slot2": "2I",
+    "score_a": 0,
+    "score_b": 1,
+    "ev": 0.8048956406500584,
+    "outcome_probs": {
+      "team_a_win": 0.184,
+      "draw_90min": 0.275,
+      "team_b_win": 0.54
+    },
+    "advance_probs": {
+      "team_a": 0.316,
+      "team_b": 0.684
+    },
+    "penalty_prob": 0.275,
+    "xg_a": 0.81,
+    "xg_b": 1.63
+  },
+  {
+    "match_num": 79,
+    "date": "2026-07-01",
+    "venue": "Mexico City",
+    "team_a": "Mexico",
+    "team_b": "Sweden",
+    "slot1": "1A",
+    "slot2": "3CEFHI",
+    "score_a": 1,
+    "score_b": 0,
+    "ev": 0.7022415115780198,
+    "outcome_probs": {
+      "team_a_win": 0.492,
+      "draw_90min": 0.27,
+      "team_b_win": 0.238
+    },
+    "advance_probs": {
+      "team_a": 0.632,
+      "team_b": 0.368
+    },
+    "penalty_prob": 0.27,
+    "xg_a": 1.66,
+    "xg_b": 1.04
+  },
+  {
+    "match_num": 80,
+    "date": "2026-07-01",
+    "venue": "Atlanta",
+    "team_a": "England",
+    "team_b": "DR Congo",
+    "slot1": "1L",
+    "slot2": "3EHIJK",
+    "score_a": 1,
+    "score_b": 0,
+    "ev": 0.9930107583793361,
+    "outcome_probs": {
+      "team_a_win": 0.646,
+      "draw_90min": 0.252,
+      "team_b_win": 0.102
+    },
+    "advance_probs": {
+      "team_a": 0.777,
+      "team_b": 0.223
+    },
+    "penalty_prob": 0.252,
+    "xg_a": 1.85,
+    "xg_b": 0.5
+  },
+  {
+    "match_num": 81,
+    "date": "2026-07-01",
+    "venue": "San Francisco",
+    "team_a": "United States",
+    "team_b": "Senegal",
+    "slot1": "1D",
+    "slot2": "3BEFIJ",
+    "score_a": 2,
+    "score_b": 0,
+    "ev": 0.8054357328794299,
+    "outcome_probs": {
+      "team_a_win": 0.607,
+      "draw_90min": 0.223,
+      "team_b_win": 0.171
+    },
+    "advance_probs": {
+      "team_a": 0.723,
+      "team_b": 0.277
+    },
+    "penalty_prob": 0.223,
+    "xg_a": 2.15,
+    "xg_b": 1.01
+  },
+  {
+    "match_num": 82,
+    "date": "2026-07-01",
+    "venue": "Seattle",
+    "team_a": "Iran",
+    "team_b": "Algeria",
+    "slot1": "1G",
+    "slot2": "3AEHIJ",
+    "score_a": 1,
+    "score_b": 0,
+    "ev": 0.7848036783785297,
+    "outcome_probs": {
+      "team_a_win": 0.461,
+      "draw_90min": 0.334,
+      "team_b_win": 0.206
+    },
+    "advance_probs": {
+      "team_a": 0.634,
+      "team_b": 0.366
+    },
+    "penalty_prob": 0.334,
+    "xg_a": 1.22,
+    "xg_b": 0.7
+  },
+  {
+    "match_num": 83,
+    "date": "2026-07-02",
+    "venue": "Toronto",
+    "team_a": "Colombia",
+    "team_b": "Croatia",
+    "slot1": "2K",
+    "slot2": "2L",
+    "score_a": 2,
+    "score_b": 1,
+    "ev": 0.6893454760766233,
+    "outcome_probs": {
+      "team_a_win": 0.525,
+      "draw_90min": 0.231,
+      "team_b_win": 0.243
+    },
+    "advance_probs": {
+      "team_a": 0.646,
+      "team_b": 0.354
+    },
+    "penalty_prob": 0.231,
+    "xg_a": 2.07,
+    "xg_b": 1.32
+  },
+  {
+    "match_num": 84,
+    "date": "2026-07-02",
+    "venue": "Los Angeles",
+    "team_a": "Spain",
+    "team_b": "Austria",
+    "slot1": "1H",
+    "slot2": "2J",
+    "score_a": 1,
+    "score_b": 0,
+    "ev": 0.9114464053489921,
+    "outcome_probs": {
+      "team_a_win": 0.625,
+      "draw_90min": 0.244,
+      "team_b_win": 0.13
+    },
+    "advance_probs": {
+      "team_a": 0.752,
+      "team_b": 0.248
+    },
+    "penalty_prob": 0.244,
+    "xg_a": 1.89,
+    "xg_b": 0.67
+  },
+  {
+    "match_num": 85,
+    "date": "2026-07-02",
+    "venue": "Vancouver",
+    "team_a": "Switzerland",
+    "team_b": "Egypt",
+    "slot1": "1B",
+    "slot2": "3EFGIJ",
+    "score_a": 1,
+    "score_b": 0,
+    "ev": 0.6849306344318382,
+    "outcome_probs": {
+      "team_a_win": 0.465,
+      "draw_90min": 0.285,
+      "team_b_win": 0.25
+    },
+    "advance_probs": {
+      "team_a": 0.613,
+      "team_b": 0.387
+    },
+    "penalty_prob": 0.285,
+    "xg_a": 1.51,
+    "xg_b": 1.02
+  },
+  {
+    "match_num": 86,
+    "date": "2026-07-02",
+    "venue": "Miami",
+    "team_a": "Argentina",
+    "team_b": "Cape Verde",
+    "slot1": "1J",
+    "slot2": "2H",
+    "score_a": 1,
+    "score_b": 0,
+    "ev": 1.1019512911244709,
+    "outcome_probs": {
+      "team_a_win": 0.728,
+      "draw_90min": 0.212,
+      "team_b_win": 0.06
+    },
+    "advance_probs": {
+      "team_a": 0.839,
+      "team_b": 0.161
+    },
+    "penalty_prob": 0.212,
+    "xg_a": 2.09,
+    "xg_b": 0.34
+  },
+  {
+    "match_num": 87,
+    "date": "2026-07-02",
+    "venue": "Kansas City",
+    "team_a": "Portugal",
+    "team_b": "Ghana",
+    "slot1": "1K",
+    "slot2": "3DEIJL",
+    "score_a": 1,
+    "score_b": 0,
+    "ev": 1.1000377227068119,
+    "outcome_probs": {
+      "team_a_win": 0.682,
+      "draw_90min": 0.252,
+      "team_b_win": 0.066
+    },
+    "advance_probs": {
+      "team_a": 0.813,
+      "team_b": 0.187
+    },
+    "penalty_prob": 0.252,
+    "xg_a": 1.8,
+    "xg_b": 0.32
+  },
+  {
+    "match_num": 88,
+    "date": "2026-07-03",
+    "venue": "Dallas",
+    "team_a": "Australia",
+    "team_b": "Belgium",
+    "slot1": "2D",
+    "slot2": "2G",
+    "score_a": 0,
+    "score_b": 0,
+    "ev": 0.8210746844222788,
+    "outcome_probs": {
+      "team_a_win": 0.199,
+      "draw_90min": 0.355,
+      "team_b_win": 0.446
+    },
+    "advance_probs": {
+      "team_a": 0.369,
+      "team_b": 0.631
+    },
+    "penalty_prob": 0.355,
+    "xg_a": 0.63,
+    "xg_b": 1.13
+  }
+]
